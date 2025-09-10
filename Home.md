@@ -13,10 +13,12 @@
 
 | 개발자   | 담당 파트     | 개발환경 및 언어          |
 |----------|---------------|--------------------------|
-| 한시원   | 서버           | python                    |
-| 조상현   | 백엔드         | C#, asp.net core                       |
-| 안세현   | 프론트엔드     | JavaScript, react                |
-| 채성우   | 프론트엔드     | JavaScript, react                |
+| 한시원   | 서버, 배포          | python          / docker          |
+| 조상현   | 백엔드, 배포      | C# / ASP.Net core     / docker                  |
+| 안세현   | 프론트엔드     | JavaScript / React                |
+| 채성우   | 프론트엔드     | JavaScript / React                |
+
+
 
 _(변동사항이 있을 수 있습니다.)_
 
