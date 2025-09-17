@@ -26,7 +26,8 @@ _(변동사항이 있을 수 있습니다.)_
 
 ## 진행상황
 
-[1주차 오픈소스](https://github.com/csh6779/TEAM_3/wiki/1%EC%A3%BC%EC%B0%A8-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4)
+[2주차 오픈소스](https://github.com/csh6779/TEAM_3/wiki/1%EC%A3%BC%EC%B0%A8-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4)
+[3주차]()
 
 ---
 
