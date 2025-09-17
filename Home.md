@@ -15,8 +15,8 @@
 |----------|---------------|--------------------------|
 | 한시원   | 서버, 배포          | python             |
 | 조상현   | 백엔드, 배포      | C# / ASP.Net core                 |
-| 안세현   | 프론트엔드     | JavaScript / React                |
-| 채성우   | 프론트엔드     | JavaScript / React                |
+| 안세현   | 프론트엔드     | JavaScript                 |
+| 채성우   | 프론트엔드     | JavaScript                |
 
 
 
