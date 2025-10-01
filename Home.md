@@ -28,7 +28,9 @@ _(변동사항이 있을 수 있습니다.)_
 
 [2주차 오픈소스](https://github.com/csh6779/TEAM_3/wiki/1%EC%A3%BC%EC%B0%A8-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4)
 
-[3주차](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki/3%EC%A3%BC%EC%B0%A8)
+[3주차 개발 방향 및 대용량 사진 제작 프로그램](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki/3%EC%A3%BC%EC%B0%A8)
+
+[4주차]()
 
 ---
 
