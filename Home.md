@@ -40,6 +40,9 @@ _(변동사항이 있을 수 있습니다.)_
 
 [8주차 중간발표](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki/8%EC%A3%BC%EC%B0%A8-%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C)
 
+[9주차](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki/9%EC%A3%BC%EC%B0%A8)
+
+
 ---
 
 ## 주제
