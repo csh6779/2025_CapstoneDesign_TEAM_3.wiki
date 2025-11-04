@@ -42,6 +42,10 @@ _(변동사항이 있을 수 있습니다.)_
 
 [9주차](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki/9%EC%A3%BC%EC%B0%A8)
 
+[10주차](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki/10%EC%A3%BC%EC%B0%A8)
+
+[11주차](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki/11%EC%A3%BC%EC%B0%A8)
+
 
 ---
 
